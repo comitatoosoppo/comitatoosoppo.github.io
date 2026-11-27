@@ -1,0 +1,289 @@
+/* ============================================
+   Comitato OSOPPO — Stile del sito statico
+   ============================================ */
+
+/* Reset & Base */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #2d3436;
+  line-height: 1.7;
+  background: #fafbfb;
+}
+
+img, svg { display: block; max-width: 100%; }
+
+a { color: inherit; text-decoration: none; }
+
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* ============================================
+   Buttons
+   ============================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4em;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background .25s, color .25s, transform .15s, box-shadow .25s;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+.btn-primary {
+  background: #27ae60;
+  color: #fff;
+}
+.btn-primary:hover { background: #219a52; }
+
+.btn-outline {
+  border: 2px solid #27ae60;
+  color: #27ae60;
+  background: transparent;
+}
+.btn-outline:hover { background: rgba(39,174,96,.08); }
+
+.btn-white {
+  background: #fff;
+  color: #27ae60;
+}
+.btn-white:hover { background: #f0faf3; }
+
+.btn-lg {
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+}
+
+/* ============================================
+   Header / Navbar
+   ============================================ */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid #e8ede9;
+}
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2d3436;
+}
+.logo-icon { font-style: normal; font-size: 1.5rem; }
+
+.nav { display: flex; align-items: center; gap: 2rem; }
+.nav a:not(.btn) {
+  font-size: .95rem;
+  font-weight: 500;
+  color: #636e72;
+  transition: color .2s;
+}
+.nav a:not(.btn):hover { color: #27ae60; }
+
+/* Mobile nav toggle */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 2.5px;
+  background: #2d3436;
+  border-radius: 2px;
+  transition: transform .3s, opacity .3s;
+}
+
+/* ============================================
+   Hero
+   ============================================ */
+.hero {
+  text-align: center;
+  padding: 7rem 1.5rem 5rem;
+  background: linear-gradient(160deg, #e8f5e9 0%, #fafbfb 60%);
+}
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.4rem, 6vw, 3.8rem);
+  color: #2d3436;
+  margin-bottom: .75rem;
+}
+.hero-subtitle {
+  font-size: 1.05rem;
+  color: #636e72;
+  margin-bottom: 1.25rem;
+}
+.hero-desc {
+  max-width: 580px;
+  margin: 0 auto 2.5rem;
+  font-size: 1.15rem;
+  color: #2d3436;
+}
+.hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+/* ============================================
+   Sections
+   ============================================ */
+.section { padding: 5rem 0; }
+.section-alt { background: #eef5f0; }
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #2d3436;
+}
+.section-title-light { color: #fff; }
+
+/* ============================================
+   About grid
+   ============================================ */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+.about-card {
+  background: #fff;
+  border: 1px solid #e8ede9;
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,.04);
+  transition: transform .2s, box-shadow .2s;
+}
+.about-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.07); }
+
+.about-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+.about-card h3 { margin-bottom: .75rem; color: #2d3436; }
+.about-card p { color: #636e72; }
+
+/* ============================================
+   Scopi list
+   ============================================ */
+.scopi-list { list-style: none; display: flex; flex-direction: column; gap: 2rem; }
+.scopi-list li {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+.scopi-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  margin-top: .1rem;
+}
+.scopi-list strong {
+  display: block;
+  font-size: 1.15rem;
+  color: #2d3436;
+  margin-bottom: .3rem;
+}
+.scopi-list p { color: #636e72; }
+
+/* ============================================
+   CTA section
+   ============================================ */
+.cta-section {
+  background: linear-gradient(135deg, #1b7a3d 0%, #27ae60 100%);
+  text-align: center;
+  padding: 5rem 1.5rem;
+}
+.cta-text {
+  max-width: 640px;
+  margin: 0 auto 2.5rem;
+  color: rgba(255,255,255,.9);
+  font-size: 1.1rem;
+}
+
+/* ============================================
+   Contact grid
+   ============================================ */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.contact-card {
+  text-align: center;
+  padding: 2.5rem 2rem;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e8ede9;
+}
+.contact-icon { font-size: 2rem; display: block; margin-bottom: .75rem; }
+.contact-card strong { display: block; margin-bottom: .3rem; }
+.contact-card a, .contact-card p { color: #27ae60; }
+
+/* ============================================
+   Footer
+   ============================================ */
+.site-footer {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  background: #2d3436;
+  color: rgba(255,255,255,.7);
+  font-size: .9rem;
+}
+.site-footer strong { color: #fff; }
+.footer-note { margin-top: .5rem; opacity: .6; }
+
+/* ============================================
+   Responsive
+   ============================================ */
+@media (max-width: 768px) {
+  .nav { 
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,.97);
+    backdrop-filter: blur(12px);
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1.25rem;
+    border-bottom: 1px solid #e8ede9;
+    box-shadow: 0 8px 24px rgba(0,0,0,.06);
+  }
+  .nav.open { display: flex; }
+  .nav-toggle { display: flex; z-index: 101; }
+  
+  .hero { padding: 5rem 1.5rem 3.5rem; }
+  .section { padding: 3.5rem 0; }
+  
+  .scopi-list li { flex-direction: column; gap: .5rem; }
+}
