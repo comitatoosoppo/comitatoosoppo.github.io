@@ -126,31 +126,59 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* ============================================
-   Hero
+   Hero / Logo banner
    ============================================ */
 .hero {
   text-align: center;
   padding: 7rem 1.5rem 5rem;
-  background: linear-gradient(160deg, #e8f5e9 0%, #fafbfb 60%);
+  background: #fafbfb;
 }
-.hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(2.4rem, 6vw, 3.8rem);
-  color: #2d3436;
-  margin-bottom: .75rem;
+
+.logo-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
 }
-.hero-subtitle {
-  font-size: 1.05rem;
-  color: #636e72;
-  margin-bottom: 1.25rem;
+
+.logo-bar {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: 6px;
+  background: #2b7a3e;
+  border-radius: 3px;
 }
-.hero-desc {
-  max-width: 580px;
-  margin: 0 auto 2.5rem;
-  font-size: 1.15rem;
-  color: #2d3436;
+
+.logo-eyebrow {
+  font-size: .95rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #3a7d4e;
 }
-.hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+.logo-title {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: clamp(2.8rem, 8vw, 4.5rem);
+  font-weight: 900;
+  line-height: 1.1;
+  color: #1b3a2a;
+}
+
+.logo-accent {
+  color: #2d8a47;
+  border-bottom: 4px solid #d4a843;
+  padding-bottom: .08em;
+}
+
+.logo-tagline {
+  font-size: clamp(1.05rem, 2.5vw, 1.3rem);
+  color: #4a5568;
+  max-width: 720px;
+}
+
+.hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap }
 
 /* ============================================
    Sections
